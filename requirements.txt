@@ -1,0 +1,20 @@
+# Core ML & Deep Learning
+torch
+torchvision
+
+# Hugging Face ecosystem
+transformers
+datasets
+huggingface_hub
+accelerate
+
+# Experiment tracking
+wandb
+
+# Data processing & evaluation
+scikit-learn
+pandas
+numpy
+
+# Utilities
+PyPDF2
