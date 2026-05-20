@@ -1,20 +1,9 @@
-# Core ML & Deep Learning
-torch
-torchvision
-
-# Hugging Face ecosystem
-transformers
-datasets
-huggingface_hub
-accelerate
-
-# Experiment tracking
-wandb
-
-# Data processing & evaluation
-scikit-learn
-pandas
-numpy
-
-# Utilities
-PyPDF2
+transformers>=4.40.0
+torch>=2.2.0
+datasets>=2.18.0
+scikit-learn>=1.4.0
+wandb>=0.17.0
+huggingface-hub>=0.22.0
+requests>=2.31.0
+pandas>=2.2.0
+numpy>=1.26.0
